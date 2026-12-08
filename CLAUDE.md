@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is a dotfiles repository managed by chezmoi, containing personal development environment configuration files. The repository manages configuration for tools like Neovim, Zsh, Git, Ghostty, Starship, Atuin, and various development utilities.
+This is a dotfiles repository managed by chezmoi, containing personal development environment configuration files. The repository manages configuration for tools like Neovim, Zsh, Git, Starship, Atuin, and various development utilities.
 
 ## Common Commands
 
@@ -45,7 +45,6 @@ Manual update command:
 - Development tools versioned and managed through mise.toml (Go, Node, Python, Ruby, Rust, Bun, etc.)
 - Homebrew packages defined in dot_Brewfile using Ruby DSL
 - Shell configuration in dot_zshrc.tmpl with zinit for plugin management
-- Terminal: Ghostty (dot_config/ghostty/)
 - Prompt: Starship (dot_config/starship.toml)
 - Shell history: Atuin (dot_config/private_atuin/)
 - Editor: Neovim (installed via Homebrew)

@@ -12,7 +12,6 @@ casks = %w[
   discord
   docker-desktop
   gcloud-cli
-  ghostty
   go-task/tap/go-task
   hiddenbar
   keeper-password-manager
