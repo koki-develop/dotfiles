@@ -51,7 +51,6 @@ formulae = %w[
   libpq
   libyaml
   node
-  mise
   mysql-client
   koki-develop/tap/blot
   koki-develop/tap/clive

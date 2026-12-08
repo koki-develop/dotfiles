@@ -22,7 +22,10 @@ ZINIT_HOME="${HOME}/.local/share/zinit/zinit.git"
 
 #
 # mise
+# https://mise.jdx.dev/installing-mise.html#mise-run
 #
 
+curl -fsSL https://mise.run | MISE_INSTALL_HELP=0 sh
+export PATH="${HOME}/.local/bin:${PATH}"
 export MISE_GLOBAL_CONFIG_FILE="${HOME}/.local/share/chezmoi/mise.toml"
 mise install

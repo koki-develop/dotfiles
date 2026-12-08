@@ -17,7 +17,7 @@ This is a dotfiles repository managed by chezmoi, containing personal developmen
 ### Development Updates
 Updates are automatically executed via `run_after_03_update_tools.sh` after `chezmoi apply`:
 - Homebrew packages (`brew update && brew bundle --global && brew upgrade`)
-- mise tools (`mise install`)
+- mise itself and its tools (`mise self-update --yes && mise install`); mise is installed via https://mise.run, not Homebrew
 - zinit plugins (`zinit update`)
 
 Manual update command:

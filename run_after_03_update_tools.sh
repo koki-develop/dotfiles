@@ -18,6 +18,7 @@ apm update --global --yes
 # mise
 #
 
+mise self-update --yes
 mise install
 
 #
