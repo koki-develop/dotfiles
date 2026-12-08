@@ -288,14 +288,12 @@ if [[ -f "${HOME}/.zshrc.local" ]]; then
 fi
 
 #
-# Auto-start herdr
+# Prompt
 #
 
 if [[ "$TERM_PROGRAM" == "claude-desktop" ]]; then
   # Claude Desktop's terminal panel: plain zsh prompt
   :
-elif [[ -z "$HERDR_ENV" ]] && [[ $- == *i* ]]; then
-  herdr
 else
   # starship
   eval "$(starship init zsh)"

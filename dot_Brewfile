@@ -43,7 +43,6 @@ formulae = %w[
   git
   git-delta
   gpg
-  herdr
   hyperfine
   imagemagick
   openjdk
