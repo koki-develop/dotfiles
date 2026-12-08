@@ -17,12 +17,12 @@ $character\
 
 [username]
 show_always = true
-style_user = "bg:#9A348E"
-style_root = "bg:#9A348E"
+style_user = "fg:#FFFFFF bg:#9A348E"
+style_root = "fg:#FFFFFF bg:#9A348E"
 format = '[$user ]($style)'
 
 [directory]
-style = "bg:#DA627D"
+style = "fg:#FFFFFF bg:#DA627D"
 format = "[ $path ]($style)"
 truncate_to_repo = false
 truncation_length = 3
@@ -30,11 +30,11 @@ truncation_symbol = "…/"
 
 [git_branch]
 symbol = ""
-style = "bg:#FCA17D"
+style = "fg:#FFFFFF bg:#FCA17D"
 format = '[ $symbol $branch ]($style)'
 
 [git_status]
-style = "bg:#FCA17D"
+style = "fg:#FFFFFF bg:#FCA17D"
 format = '[$all_status$ahead_behind ]($style)'
 deleted = '󰅖'
 
@@ -49,5 +49,5 @@ format = '$duration '
 [time]
 disabled = false
 time_format = "%T"
-style = "bg:#06969A"
+style = "fg:#FFFFFF bg:#06969A"
 format = '[ 󰅐 $time]($style)'
