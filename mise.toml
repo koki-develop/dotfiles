@@ -5,7 +5,7 @@ node = "24.23.0"
 python = "3.15.2"
 ruby = "4.0.10"
 rust = "1.100.1"
-terraform = "1.17.2"
+terraform = "1.17.3"
 
 claude-code = "2.1.337"
 
