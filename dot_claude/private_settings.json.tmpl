@@ -102,6 +102,10 @@
           {
             "type": "command",
             "command": "mise --cd \"$CLAUDE_PROJECT_DIR\" env -s zsh >> \"$CLAUDE_ENV_FILE\"; echo 'export PATH=\"$HOME/.local/share/mise/shims:$PATH\"' >> \"$CLAUDE_ENV_FILE\""
+          },
+          {
+            "type": "command",
+            "command": "~/work/repos/github.com/koki-develop/rex-extensions/claude-usage/session-start.sh"
           }
         ]
       }
@@ -110,7 +114,7 @@
   "enableWorkflows": true,
   "statusLine": {
     "type": "command",
-    "command": "~/.claude/statusline.ts"
+    "command": "~/work/repos/github.com/koki-develop/rex-extensions/claude-usage/statusline.sh"
   },
   "enabledPlugins": {
     "typescript-lsp@claude-plugins-official": true,
@@ -162,7 +166,12 @@
   "skipWorkflowUsageWarning": true,
   "preferredNotifChannel": "ghostty",
   "autoCompactEnabled": true,
-  "idleCompaction": false,
+  "idleCompaction": true,
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": "auto"
+    }
+  },
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true
 }
