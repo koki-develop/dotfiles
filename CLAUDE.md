@@ -16,7 +16,8 @@ This is a dotfiles repository managed by chezmoi, containing personal developmen
 
 ### Development Updates
 Updates are automatically executed via `run_after_03_update_tools.sh` after `chezmoi apply`:
-- Homebrew packages (`brew update && brew bundle --global && brew upgrade`)
+- Homebrew packages (`brew update && brew bundle --global --no-upgrade && brew upgrade --yes`)
+- APM packages (`apm update --global --yes`)
 - mise itself and its tools (`mise self-update --yes && mise install`); mise is installed via https://mise.run, not Homebrew
 - zinit plugins (`zinit update`)
 
@@ -51,18 +52,7 @@ Manual update command:
 - Claude Code: dot_claude/ (settings.json, skills)
 - Global mise config at ~/.local/share/chezmoi/mise.toml (referenced via MISE_GLOBAL_CONFIG_FILE)
 
-### Key Dependencies
-- **chezmoi**: Dotfiles management system
-- **mise**: Development tool version management (successor to asdf)
-- **Task**: Task runner for common operations
-- **Homebrew**: Package management for macOS
-- **zinit**: Zsh plugin manager
-- **Neovim**: Text editor (installed via Homebrew)
-- **Starship**: Cross-shell prompt
-- **Atuin**: Shell history sync and search
-
 ### Security
-- SSH keys and sensitive data managed as private templates
 - Keeper Commander integration for secret management and credential injection
 - GPG signing enabled for Git commits
 - AWS configuration managed through Keeper Commander templates
@@ -74,7 +64,7 @@ Manual update command:
 
 ### Default Task Workflow
 The `task` command (or `task default`) performs a complete update workflow:
-1. Authenticate with Keeper Commander (`keeper shell`)
-2. Fetch and rebase from origin/main
+1. Fetch and rebase from origin/main (`git pull --rebase origin main`)
+2. Authenticate with Keeper Commander (`keeper login`)
 3. Apply dotfiles changes (`chezmoi apply -v`)
 4. After apply, `run_after_03_update_tools.sh` automatically updates tools
