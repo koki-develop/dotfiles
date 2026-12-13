@@ -13,6 +13,11 @@
     {
       "matchPackageNames": ["aqua:anthropics/claude-code"],
       "minimumReleaseAge": "2 days"
+    },
+    {
+      "matchManagers": ["mise"],
+      "matchDepNames": ["terraform"],
+      "automerge": false
     }
   ]
 }
