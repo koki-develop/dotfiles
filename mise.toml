@@ -19,7 +19,7 @@ claude-code = "2.1.348"
 
 "aqua:evilmartians/lefthook" = "2.3.2"
 
-"github:microsoft/apm" = "0.40.0"
+"github:microsoft/apm" = "0.40.1"
 "github:vercel-labs/fx" = "latest"
 
 [settings]
